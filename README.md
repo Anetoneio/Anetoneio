@@ -67,6 +67,7 @@
 
 ## 🚀 Recently pushed
 <!--REPOS:START-->
+- [**campus-event-portal**](https://github.com/Anetoneio/campus-event-portal) — No description · `TypeScript` · ⭐ 0
 - [**CoolPath-X**](https://github.com/Anetoneio/CoolPath-X) — No description · `Python` · ⭐ 0
 - [**rag_pipeline**](https://github.com/Anetoneio/rag_pipeline) — No description · `Python` · ⭐ 0
 - [**healthbot_p1**](https://github.com/Anetoneio/healthbot_p1) — No description · `Python` · ⭐ 0
@@ -75,12 +76,12 @@
 
 ## ⚡ Recent activity
 <!--ACTIVITY:START-->
+- 🔀 Merged a PR in [Anetoneio/campus-event-portal](https://github.com/Anetoneio/campus-event-portal)
+- 🔀 Opened a PR in [Anetoneio/campus-event-portal](https://github.com/Anetoneio/campus-event-portal)
+- 🔀 Merged a PR in [Anetoneio/campus-event-portal](https://github.com/Anetoneio/campus-event-portal)
+- 🔀 Opened a PR in [Anetoneio/campus-event-portal](https://github.com/Anetoneio/campus-event-portal)
 - ⭐ Starred [spidey-2917/Pedrinho-Prototype](https://github.com/spidey-2917/Pedrinho-Prototype)
 - 🔨 Pushed 1 commit(s) to [Anetoneio/bug-hunt-hackathon](https://github.com/Anetoneio/bug-hunt-hackathon)
-- ⭐ Starred [architgore050/bug-hunt-hackathon](https://github.com/architgore050/bug-hunt-hackathon)
-- 🔀 Merged a PR in [architgore050/bug-hunt-hackathon](https://github.com/architgore050/bug-hunt-hackathon)
-- 🔀 Opened a PR in [architgore050/bug-hunt-hackathon](https://github.com/architgore050/bug-hunt-hackathon)
-- 🔀 Closed a PR in [architgore050/bug-hunt-hackathon](https://github.com/architgore050/bug-hunt-hackathon)
 <!--ACTIVITY:END-->
 
 ## 📝 Latest posts
@@ -100,6 +101,6 @@ _Add a feed URL in the workflow to show posts here._
   <a href="www.linkedin.com/in/yogesh-bhagwani-b63048332"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
-<p align="center"><sub>Auto-updated · last run: <!--UPDATED:START-->2026-12-08 05:58 UTC<!--UPDATED:END--></sub></p>
+<p align="center"><sub>Auto-updated · last run: <!--UPDATED:START-->2026-12-08 17:56 UTC<!--UPDATED:END--></sub></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" alt="footer" />
