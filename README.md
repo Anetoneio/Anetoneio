@@ -84,16 +84,7 @@
 - 🔀 Opened a PR in [Anetoneio/campus-event-portal](https://github.com/Anetoneio/campus-event-portal)
 <!--ACTIVITY:END-->
 
-## 📝 Latest posts
-<!--POSTS:START-->
-_Add a feed URL in the workflow to show posts here._
-<!--POSTS:END-->
 
-## ⏱️ Coding time (WakaTime)
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
-
----
 
 ## 🌐 Connect with me
 
