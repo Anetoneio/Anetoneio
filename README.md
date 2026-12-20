@@ -89,7 +89,7 @@
 ## 🌐 Connect with me
 
 <p align="center">
-  <a href="www.linkedin.com/in/yogesh-bhagwani-b63048332"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/yogesh-bhagwani-b63048332"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 <p align="center"><sub>Auto-updated · last run: <!--UPDATED:START-->2026-12-20 11:37 UTC<!--UPDATED:END--></sub></p>
